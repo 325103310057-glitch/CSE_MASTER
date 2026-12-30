@@ -1,0 +1,377 @@
+{
+  "entities": {
+    "AdminRecord": {
+      "title": "Admin Record",
+      "description": "Trusted administrator marker document.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "grantedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid"]
+    },
+    "UserProfile": {
+      "title": "User Profile",
+      "description": "Private student account profile and learning preferences.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "email": { "type": "string", "maxLength": 160 },
+        "photoURL": { "type": "string", "maxLength": 500 },
+        "role": { "type": "string", "enum": ["student", "admin"] },
+        "status": { "type": "string", "enum": ["active", "suspended"] },
+        "targetRole": { "type": "string", "maxLength": 80 },
+        "primaryStack": { "type": "string", "maxLength": 80 },
+        "experienceLevel": { "type": "string", "enum": ["Beginner", "Intermediate", "Advanced"] },
+        "dailyGoalMinutes": { "type": "number" },
+        "streakDays": { "type": "number" },
+        "totalXp": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "lastLoginAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "email", "role", "status", "createdAt", "updatedAt"]
+    },
+    "Enrollment": {
+      "title": "Enrollment",
+      "description": "Tracks a student's enrollment and progress within a course.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "academyId": { "type": "string", "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "courseId": { "type": "string", "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "courseTitle": { "type": "string", "maxLength": 160 },
+        "completedLessonsCount": { "type": "number" },
+        "totalLessonsCount": { "type": "number" },
+        "progressPercent": { "type": "number" },
+        "enrolledAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "academyId", "courseId", "courseTitle", "completedLessonsCount", "totalLessonsCount", "progressPercent", "enrolledAt", "updatedAt"]
+    },
+    "LessonProgress": {
+      "title": "Lesson Progress",
+      "description": "Per-lesson completion, bookmark, personal note, and quiz score.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "academyId": { "type": "string", "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "courseId": { "type": "string", "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "lessonId": { "type": "string", "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "completed": { "type": "boolean" },
+        "bookmarked": { "type": "boolean" },
+        "note": { "type": "string", "maxLength": 4000 },
+        "quizScore": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "academyId", "courseId", "lessonId", "completed", "bookmarked", "updatedAt"]
+    },
+    "CodeSubmission": {
+      "title": "Code Submission",
+      "description": "Coding Lab problem submission record.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "problemId": { "type": "string", "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "problemTitle": { "type": "string", "maxLength": 160 },
+        "language": { "type": "string", "maxLength": 32 },
+        "sourceCode": { "type": "string", "maxLength": 64000 },
+        "status": { "type": "string", "enum": ["Passed", "Partial", "Failed", "Compiled", "Saved"] },
+        "passedCount": { "type": "number" },
+        "totalCount": { "type": "number" },
+        "executionTimeMs": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "problemId", "problemTitle", "language", "sourceCode", "status", "passedCount", "totalCount", "createdAt"]
+    },
+    "ProjectSubmission": {
+      "title": "Project Submission",
+      "description": "Project Lab submission with repository link and rubric evaluation.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "projectId": { "type": "string", "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "projectTitle": { "type": "string", "maxLength": 160 },
+        "level": { "type": "string", "enum": ["Beginner", "Intermediate", "Advanced"] },
+        "repoUrl": { "type": "string", "maxLength": 400 },
+        "deploymentUrl": { "type": "string", "maxLength": 400 },
+        "notes": { "type": "string", "maxLength": 2000 },
+        "status": { "type": "string", "enum": ["Submitted", "In Review", "Approved", "Needs Revision"] },
+        "rubricScore": { "type": "number" },
+        "feedback": { "type": "string", "maxLength": 2000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "projectId", "projectTitle", "level", "repoUrl", "status", "createdAt", "updatedAt"]
+    },
+    "CertificateRecord": {
+      "title": "Certificate Record",
+      "description": "Student saved or completed external free certification tracking record.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "certId": { "type": "string", "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "maxLength": 180 },
+        "provider": { "type": "string", "maxLength": 100 },
+        "officialUrl": { "type": "string", "maxLength": 400 },
+        "status": { "type": "string", "enum": ["Saved", "In Progress", "Completed"] },
+        "credentialUrl": { "type": "string", "maxLength": 400 },
+        "verifiedFreeCert": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "certId", "title", "provider", "officialUrl", "status", "verifiedFreeCert", "updatedAt"]
+    },
+    "NotificationItem": {
+      "title": "Notification",
+      "description": "In-app notification delivered to a student.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "maxLength": 140 },
+        "body": { "type": "string", "maxLength": 500 },
+        "category": { "type": "string", "enum": ["Course", "Certificate", "Challenge", "Project", "Placement", "System"] },
+        "read": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "title", "body", "category", "read", "createdAt"]
+    },
+    "ExternalCertOverride": {
+      "title": "External Certification Listing",
+      "description": "Admin-verified external free certificate listing.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 180 },
+        "provider": { "type": "string", "maxLength": 100 },
+        "officialUrl": { "type": "string", "maxLength": 400 },
+        "subject": { "type": "string", "maxLength": 80 },
+        "difficulty": { "type": "string", "enum": ["Beginner", "Intermediate", "Advanced"] },
+        "duration": { "type": "string", "maxLength": 60 },
+        "isCourseFree": { "type": "boolean" },
+        "isCertificateFree": { "type": "boolean" },
+        "eligibility": { "type": "string", "maxLength": 500 },
+        "assessment": { "type": "string", "maxLength": 400 },
+        "status": { "type": "string", "enum": ["Verified Active", "Needs Review", "Archived"] },
+        "lastVerifiedAt": { "type": "string", "format": "date-time" },
+        "updatedBy": { "type": "string", "maxLength": 160 }
+      },
+      "required": ["title", "provider", "officialUrl", "subject", "difficulty", "isCourseFree", "isCertificateFree", "status", "lastVerifiedAt"]
+    },
+    "CustomCourse": {
+      "title": "Custom Course",
+      "description": "Admin-authored course entry across the 12 academies.",
+      "type": "object",
+      "properties": {
+        "academyId": { "type": "string", "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "maxLength": 160 },
+        "description": { "type": "string", "maxLength": 1200 },
+        "difficulty": { "type": "string", "enum": ["Beginner", "Intermediate", "Advanced"] },
+        "duration": { "type": "string", "maxLength": 60 },
+        "instructor": { "type": "string", "maxLength": 100 },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["academyId", "title", "description", "difficulty", "duration", "published", "createdAt", "updatedAt"]
+    },
+    "AuditLog": {
+      "title": "Admin Audit Log",
+      "description": "Immutable record of administrative operations.",
+      "type": "object",
+      "properties": {
+        "actorUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "actorEmail": { "type": "string", "maxLength": 160 },
+        "action": { "type": "string", "maxLength": 100 },
+        "target": { "type": "string", "maxLength": 160 },
+        "details": { "type": "string", "maxLength": 1000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["actorUid", "actorEmail", "action", "target", "createdAt"]
+    },
+    "YouTubeResource": {
+      "title": "YouTube Resource",
+      "description": "Curated and verified YouTube channel, playlist, or video resource mapped to an academy, subject, unit, and topic.",
+      "type": "object",
+      "properties": {
+        "type": { "type": "string", "enum": ["channel", "playlist", "video"] },
+        "title": { "type": "string", "minLength": 2, "maxLength": 180 },
+        "channelName": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "channelUrl": { "type": "string", "maxLength": 400 },
+        "officialUrl": { "type": "string", "maxLength": 400 },
+        "embedId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]{0,64}$" },
+        "academyId": { "type": "string", "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "subject": { "type": "string", "maxLength": 80 },
+        "unit": { "type": "string", "maxLength": 120 },
+        "topic": { "type": "string", "maxLength": 120 },
+        "sortOrder": { "type": "number" },
+        "difficulty": { "type": "string", "enum": ["Beginner", "Intermediate", "Advanced"] },
+        "tier": { "type": "string", "enum": ["Beginner Recommendation", "Best Detailed Explanation", "Advanced / Interview Preparation"] },
+        "language": { "type": "string", "enum": ["English", "Hindi", "Telugu", "Other"] },
+        "duration": { "type": "string", "maxLength": 60 },
+        "qualityNotes": { "type": "string", "maxLength": 600 },
+        "status": { "type": "string", "enum": ["Verified Active", "Pending Review", "Disabled"] },
+        "featured": { "type": "boolean" },
+        "relatedLessonId": { "type": "string", "maxLength": 80 },
+        "relatedProjectId": { "type": "string", "maxLength": 80 },
+        "lastVerifiedAt": { "type": "string", "format": "date-time" },
+        "updatedBy": { "type": "string", "maxLength": 160 }
+      },
+      "required": ["type", "title", "channelName", "channelUrl", "officialUrl", "academyId", "subject", "difficulty", "tier", "language", "status", "featured", "lastVerifiedAt"]
+    },
+    "YouTubeChannel": {
+      "title": "YouTube Channel",
+      "description": "Admin-managed curated educational YouTube channel.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "handle": { "type": "string", "maxLength": 80 },
+        "url": { "type": "string", "maxLength": 400 },
+        "category": { "type": "string", "maxLength": 100 },
+        "academyId": { "type": "string", "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "languageLabel": { "type": "string", "maxLength": 80 },
+        "bestFor": { "type": "string", "maxLength": 300 },
+        "teachingStrength": { "type": "string", "maxLength": 400 },
+        "tier": { "type": "string", "enum": ["Beginner Recommendation", "Best Detailed Explanation", "Advanced / Interview Preparation"] },
+        "published": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "url", "category", "academyId", "tier", "published", "updatedAt"]
+    },
+    "YouTubeProgress": {
+      "title": "YouTube Progress",
+      "description": "Student saved, bookmarked, note, watch history, and manually confirmed completion status for a YouTube resource.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "resourceId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "resourceTitle": { "type": "string", "maxLength": 180 },
+        "academyId": { "type": "string", "maxLength": 80, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "subject": { "type": "string", "maxLength": 80 },
+        "status": { "type": "string", "enum": ["Saved", "In Progress", "Completed"] },
+        "note": { "type": "string", "maxLength": 4000 },
+        "bookmarked": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "resourceId", "resourceTitle", "academyId", "subject", "status", "bookmarked", "updatedAt"]
+    },
+    "CodingProblemRecord": {
+      "title": "Coding Problem",
+      "description": "Admin-managed curated DSA & LeetCode-style problem record.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "slug": { "type": "string", "maxLength": 120 },
+        "leetcodeNumber": { "type": "number" },
+        "leetcodeUrl": { "type": "string", "maxLength": 400 },
+        "difficulty": { "type": "string", "enum": ["Easy", "Medium", "Hard"] },
+        "topic": { "type": "string", "maxLength": 80 },
+        "pattern": { "type": "string", "maxLength": 100 },
+        "description": { "type": "string", "maxLength": 4000 },
+        "inputFormat": { "type": "string", "maxLength": 600 },
+        "outputFormat": { "type": "string", "maxLength": 600 },
+        "constraintsText": { "type": "string", "maxLength": 1200 },
+        "hintsText": { "type": "string", "maxLength": 1600 },
+        "approachText": { "type": "string", "maxLength": 2000 },
+        "complexityText": { "type": "string", "maxLength": 200 },
+        "functionName": { "type": "string", "maxLength": 60 },
+        "starterJs": { "type": "string", "maxLength": 8000 },
+        "published": { "type": "boolean" },
+        "archived": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "difficulty", "topic", "description", "published", "updatedAt"]
+    },
+    "ProblemProgress": {
+      "title": "Problem Progress",
+      "description": "Per-user DSA problem status, bookmark, notes, and last attempted language.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "problemId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "problemTitle": { "type": "string", "maxLength": 160 },
+        "topic": { "type": "string", "maxLength": 80 },
+        "difficulty": { "type": "string", "enum": ["Easy", "Medium", "Hard"] },
+        "status": { "type": "string", "enum": ["Not Started", "Attempted", "Solved", "Needs Revision"] },
+        "bookmarked": { "type": "boolean" },
+        "attempts": { "type": "number" },
+        "lastLanguage": { "type": "string", "maxLength": 32 },
+        "notes": { "type": "string", "maxLength": 4000 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "problemId", "problemTitle", "topic", "difficulty", "status", "bookmarked", "updatedAt"]
+    },
+    "CodingWorkspace": {
+      "title": "Coding Workspace",
+      "description": "Per-user isolated saved code workspace for each language.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "language": { "type": "string", "maxLength": 32, "pattern": "^[a-z0-9_\\-]+$" },
+        "sourceCode": { "type": "string", "maxLength": 64000 },
+        "stdin": { "type": "string", "maxLength": 16000 },
+        "theme": { "type": "string", "enum": ["vs-dark", "light"] },
+        "fontSize": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "language", "sourceCode", "updatedAt"]
+    },
+    "AIMentorSession": {
+      "title": "AI Mentor Session",
+      "description": "Per-user teaching-first AI mentor conversation session.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "sessionKey": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "problemId": { "type": "string", "maxLength": 128 },
+        "problemTitle": { "type": "string", "maxLength": 160 },
+        "stage": { "type": "number" },
+        "solutionRevealed": { "type": "boolean" },
+        "messagesJson": { "type": "string", "maxLength": 48000 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "sessionKey", "stage", "solutionRevealed", "messagesJson", "updatedAt"]
+    },
+    "AssessmentResult": {
+      "title": "Assessment Result",
+      "description": "Recorded coding assessment, timed challenge, or mock interview outcome.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "assessmentId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "maxLength": 160 },
+        "type": { "type": "string", "enum": ["topic", "difficulty", "timed", "weekly", "mock_interview"] },
+        "topic": { "type": "string", "maxLength": 80 },
+        "difficulty": { "type": "string", "enum": ["Easy", "Medium", "Hard", "Mixed"] },
+        "attemptedCount": { "type": "number" },
+        "solvedCount": { "type": "number" },
+        "accuracyPercent": { "type": "number" },
+        "avgTimeMs": { "type": "number" },
+        "durationSec": { "type": "number" },
+        "score": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "assessmentId", "title", "type", "topic", "difficulty", "attemptedCount", "solvedCount", "accuracyPercent", "score", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/admins/{uid}": { "schema": { "$ref": "#/entities/AdminRecord" }, "description": "Trusted admin identity markers" },
+    "/users/{uid}": { "schema": { "$ref": "#/entities/UserProfile" }, "description": "Private student profiles and preferences" },
+    "/enrollments/{enrollmentId}": { "schema": { "$ref": "#/entities/Enrollment" }, "description": "Student course enrollments" },
+    "/lessonProgress/{progressId}": { "schema": { "$ref": "#/entities/LessonProgress" }, "description": "Lesson completion, notes, bookmarks, quiz scores" },
+    "/codeSubmissions/{submissionId}": { "schema": { "$ref": "#/entities/CodeSubmission" }, "description": "Coding Lab submissions" },
+    "/projectSubmissions/{submissionId}": { "schema": { "$ref": "#/entities/ProjectSubmission" }, "description": "Project Lab submissions and evaluations" },
+    "/certificateRecords/{recordId}": { "schema": { "$ref": "#/entities/CertificateRecord" }, "description": "Saved/completed external free certificate records" },
+    "/notifications/{notifId}": { "schema": { "$ref": "#/entities/NotificationItem" }, "description": "Per-user in-app notifications" },
+    "/externalCertOverrides/{certId}": { "schema": { "$ref": "#/entities/ExternalCertOverride" }, "description": "Admin-managed verified free certification catalog" },
+    "/customCourses/{courseId}": { "schema": { "$ref": "#/entities/CustomCourse" }, "description": "Admin-published courses" },
+    "/auditLogs/{logId}": { "schema": { "$ref": "#/entities/AuditLog" }, "description": "Immutable admin audit trail" },
+    "/youtubeResources/{resourceId}": { "schema": { "$ref": "#/entities/YouTubeResource" }, "description": "Verified YouTube channels, playlists, and videos" },
+    "/youtubeChannels/{channelId}": { "schema": { "$ref": "#/entities/YouTubeChannel" }, "description": "Admin-managed recommended YouTube channels" },
+    "/youtubeProgress/{progressId}": { "schema": { "$ref": "#/entities/YouTubeProgress" }, "description": "Per-user saved, noted, recently watched, and manually marked YouTube resources" },
+    "/codingProblems/{problemId}": { "schema": { "$ref": "#/entities/CodingProblemRecord" }, "description": "Admin-managed global DSA and LeetCode problem library" },
+    "/problemProgress/{progressId}": { "schema": { "$ref": "#/entities/ProblemProgress" }, "description": "Per-user DSA problem status, bookmarks, notes, and attempts" },
+    "/codingWorkspaces/{workspaceId}": { "schema": { "$ref": "#/entities/CodingWorkspace" }, "description": "Per-user saved code workspace per language" },
+    "/aiMentorSessions/{sessionId}": { "schema": { "$ref": "#/entities/AIMentorSession" }, "description": "Per-user teaching-first AI mentor sessions" },
+    "/assessmentResults/{resultId}": { "schema": { "$ref": "#/entities/AssessmentResult" }, "description": "Per-user coding assessment and timed challenge outcomes" }
+  }
+}

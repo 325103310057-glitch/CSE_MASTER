@@ -1,0 +1,1250 @@
+# MASTER DEVELOPMENT PROMPT — CSE MASTER
+## Complete Computer Science & Engineering and IT Career Learning Ecosystem
+
+You are acting as a principal software architect, senior full-stack engineer, Android engineer, AI/ML engineer, UI/UX designer, cybersecurity engineer, database architect, DevOps engineer, QA engineer and technical education specialist.
+
+Your assignment is to inspect, upgrade, implement and deliver a complete production-ready educational technology platform called:
+
+# CSE MASTER
+### Learn. Code. Build. Innovate. Get Hired.
+
+The platform must provide complete Computer Science and Engineering education, programming languages, IT career learning tracks, genuinely free external courses and certificates, practical coding laboratories, projects, AI-powered tutoring, technical assessments, career preparation and placement readiness.
+
+This is NOT a request to create a landing page, UI mockup, static dashboard, demonstration application or incomplete prototype.
+
+Build a fully working product.
+
+---
+
+# PHASE 0 — EXISTING PROJECT INSPECTION (MANDATORY)
+
+Before changing any code:
+
+1. Inspect the complete existing Cybersecurity platform project.
+2. Identify its frontend framework, backend, database, authentication, APIs, storage, hosting, notifications, user dashboard and admin console.
+3. Inspect every existing route, component, feature, database collection/table, authentication flow and integration.
+4. Identify all functioning features and preserve their working behaviour.
+5. Identify existing bugs, incomplete features, security weaknesses and broken integrations.
+6. Prepare an internal implementation inventory and dependency map.
+7. Reuse the proven working architecture and feature implementations where appropriate.
+8. Create a separate CSE MASTER product identity, data model and learning content.
+9. Do not destroy or overwrite the original Cybersecurity platform.
+10. Do not replace existing working services with mock data or unrelated services.
+
+IMPORTANT:
+
+If the existing project contains working authentication, dashboards, progress tracking, administration, certificates, notifications, course management, analytics or other features, preserve and adapt their functionality.
+
+Do not assume a feature is functional merely because a button or page exists. Verify its actual backend behaviour.
+
+Do not start a complete rewrite when targeted modifications are sufficient.
+
+If an essential external service requires credentials, implement the correct integration interface, document the required configuration and provide an accurate configuration status. Never pretend the integration is working without verification.
+
+---
+
+# PHASE 1 — BRANDING AND FUTURISTIC DESIGN
+
+Create a completely new visual identity for CSE MASTER.
+
+Do not copy the Cybersecurity platform's colour scheme or simply rename its logo.
+
+Design direction:
+
+- Futuristic computer science aesthetic.
+- Premium next-generation technology interface.
+- Deep obsidian, graphite and midnight backgrounds.
+- Electric violet, cyan and subtle emerald accents.
+- Sophisticated typography.
+- Carefully designed gradients and lighting.
+- Subtle glassmorphism.
+- High-quality interactive animations.
+- Technical visualisations and 3D-inspired elements.
+- Modern dashboard cards.
+- Beautiful data visualisations.
+- Smooth page transitions.
+- Premium hover interactions.
+- Clear information hierarchy.
+
+Avoid excessive neon, cluttered layouts, generic templates and cheap-looking gradients.
+
+Create a recognisable visual identity across all pages.
+
+### Homepage
+
+Implement:
+
+1. Premium navigation bar.
+2. CSE MASTER brand identity.
+3. Hero section with a compelling headline.
+4. Animated futuristic computer-science background.
+5. Explore Academies action.
+6. Start Learning action.
+7. Browse Free Certificates action.
+8. Explore Projects action.
+9. Placement Preparation action.
+10. Learning academy overview.
+11. Featured courses.
+12. Free certificate opportunities.
+13. Practical project showcase.
+14. Coding challenge section.
+15. AI learning assistant introduction.
+16. Career pathways.
+17. Placement preparation section.
+18. Student achievements.
+19. Testimonials only when genuine.
+20. Comprehensive footer.
+
+All navigation links and buttons must work.
+
+### Responsive design
+
+Support:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Android smartphones.
+- iPhones.
+- PWA installation.
+
+Use responsive layouts, adaptive typography, mobile navigation and proper touch targets.
+
+Never allow horizontal overflow, clipped buttons, overlapping cards or unreadable text on mobile.
+
+---
+
+# PHASE 2 — COMPLETE CSE LEARNING ACADEMIES
+
+Create 12 major learning academies.
+
+## ACADEMY 1: PROGRAMMING LANGUAGES
+
+Provide structured beginner-to-advanced courses for:
+
+1. C
+2. C++
+3. Java
+4. Python
+5. JavaScript
+6. TypeScript
+7. C#
+8. Go
+9. Rust
+10. Kotlin
+11. Swift
+12. PHP
+13. Ruby
+14. Dart
+15. SQL
+16. R
+17. Julia
+18. MATLAB
+19. Bash
+20. PowerShell
+21. Assembly
+22. Verilog
+23. VHDL
+
+For each language provide:
+
+- Introduction and installation.
+- Syntax.
+- Variables and data types.
+- Operators.
+- Conditional statements.
+- Loops.
+- Functions.
+- Arrays and strings.
+- Object-oriented programming.
+- Exception handling.
+- Collections and libraries.
+- File handling.
+- Memory management where applicable.
+- Advanced concepts.
+- Data structures.
+- Algorithms.
+- Practical programs.
+- Interview questions.
+- Projects.
+- Topic-wise tests.
+
+Do not teach every language at the same depth. Create complete learning paths and identify recommended primary languages.
+
+## ACADEMY 2: DATA STRUCTURES AND ALGORITHMS
+
+Cover:
+
+- Complexity analysis.
+- Arrays.
+- Strings.
+- Linked lists.
+- Stacks.
+- Queues.
+- Hash tables.
+- Searching.
+- Sorting.
+- Recursion.
+- Backtracking.
+- Trees.
+- Binary search trees.
+- Heaps.
+- Tries.
+- Graphs.
+- Greedy algorithms.
+- Dynamic programming.
+- Sliding window.
+- Two pointers.
+- Bit manipulation.
+- Disjoint set union.
+- Advanced graph algorithms.
+- Advanced problem-solving patterns.
+
+Include 300–500 carefully selected problems, progressing from beginner to advanced.
+
+Provide:
+- Topic-wise problem sets.
+- Difficulty levels.
+- Hints.
+- Editorial explanations.
+- Multiple approaches.
+- Time and space complexity.
+- Hidden test cases.
+- Coding contests.
+- Daily challenges.
+- Company-oriented question collections.
+
+## ACADEMY 3: CORE COMPUTER SCIENCE
+
+Complete courses in:
+
+- DBMS.
+- Operating Systems.
+- Computer Networks.
+- Object-Oriented Programming.
+- Computer Organization and Architecture.
+- Theory of Computation.
+- Compiler Design.
+- Software Engineering.
+- Discrete Mathematics.
+- Design and Analysis of Algorithms.
+- Computer Graphics.
+- Distributed Systems.
+- Parallel Computing.
+- Human-Computer Interaction.
+
+Each course must contain explanations, examples, diagrams, practical applications, quizzes, revision materials and interview questions.
+
+## ACADEMY 4: FULL-STACK DEVELOPMENT
+
+Frontend:
+
+- HTML.
+- CSS.
+- JavaScript.
+- TypeScript.
+- React.
+- Next.js.
+- Angular.
+- Vue.
+- Responsive design.
+- Accessibility.
+
+Backend:
+
+- Node.js.
+- Express.
+- Java Spring Boot.
+- Python Django.
+- FastAPI.
+- REST APIs.
+- Authentication.
+- Authorization.
+- Microservices.
+- API security.
+
+Database:
+
+- MySQL.
+- PostgreSQL.
+- MongoDB.
+- Redis.
+- Database design.
+- Query optimization.
+
+Include complete frontend-to-backend projects.
+
+## ACADEMY 5: ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING
+
+Cover:
+
+- Mathematics for AI.
+- Python for AI.
+- NumPy.
+- Pandas.
+- Data visualization.
+- Statistics.
+- Linear algebra.
+- Probability.
+- Supervised learning.
+- Unsupervised learning.
+- Regression.
+- Classification.
+- Clustering.
+- Decision trees.
+- Random forests.
+- Model evaluation.
+- Deep learning.
+- Neural networks.
+- CNN.
+- RNN.
+- Transformers.
+- Natural Language Processing.
+- Computer Vision.
+- Generative AI.
+- Large Language Models.
+- Prompt engineering.
+- Retrieval-Augmented Generation.
+- Vector databases.
+- AI agents.
+- Model deployment.
+- MLOps.
+
+Provide notebooks, datasets, experiments and end-to-end projects.
+
+## ACADEMY 6: CLOUD COMPUTING AND DEVOPS
+
+Include:
+
+- Linux.
+- Networking fundamentals.
+- AWS.
+- Microsoft Azure.
+- Google Cloud.
+- Docker.
+- Kubernetes.
+- Jenkins.
+- GitHub Actions.
+- CI/CD.
+- Terraform.
+- Infrastructure as Code.
+- Monitoring.
+- Logging.
+- Site Reliability Engineering.
+- Cloud security.
+
+## ACADEMY 7: CYBERSECURITY
+
+Include:
+
+- Networking security.
+- Cryptography.
+- Operating system security.
+- Web application security.
+- Secure coding.
+- Ethical hacking fundamentals.
+- Penetration testing in authorised labs.
+- Vulnerability assessment.
+- Digital forensics.
+- Security operations.
+- Incident response.
+- Cloud security.
+
+Reuse suitable educational features from the existing Cybersecurity platform, but do not duplicate or merge its student records.
+
+## ACADEMY 8: MOBILE APP DEVELOPMENT
+
+Include:
+
+- Android fundamentals.
+- Kotlin.
+- Java Android development.
+- Jetpack Compose.
+- Flutter.
+- Dart.
+- Swift.
+- iOS development.
+- Mobile UI/UX.
+- API integration.
+- Mobile security.
+- Application deployment.
+
+## ACADEMY 9: DATA SCIENCE AND DATA ENGINEERING
+
+Include:
+
+- Python.
+- R.
+- SQL.
+- Statistics.
+- Data cleaning.
+- Data analysis.
+- Power BI.
+- Tableau.
+- Apache Spark.
+- Apache Kafka.
+- Apache Airflow.
+- Data warehouses.
+- ETL/ELT pipelines.
+- Big Data.
+
+## ACADEMY 10: SYSTEMS AND EMERGING TECHNOLOGIES
+
+Include:
+
+- Computer architecture.
+- Embedded systems.
+- IoT.
+- Blockchain.
+- Quantum computing fundamentals.
+- Distributed computing.
+- Parallel programming.
+- High-performance computing.
+- Edge computing.
+
+## ACADEMY 11: SOFTWARE ARCHITECTURE AND SYSTEM DESIGN
+
+Include:
+
+- SOLID principles.
+- Design patterns.
+- Low-Level Design.
+- High-Level Design.
+- Object-oriented design.
+- API architecture.
+- Database architecture.
+- Caching.
+- Message queues.
+- Load balancing.
+- Scalability.
+- Reliability.
+- Distributed system design.
+- Performance engineering.
+
+## ACADEMY 12: CAREER AND PLACEMENT PREPARATION
+
+Include:
+
+- Quantitative aptitude.
+- Logical reasoning.
+- Verbal ability.
+- Coding assessments.
+- Technical interviews.
+- HR interviews.
+- Resume preparation.
+- LinkedIn profile improvement.
+- GitHub portfolio.
+- Mock interviews.
+- Group discussion.
+- Internship preparation.
+- Placement strategies.
+
+---
+
+# PHASE 3 — FREE COURSES AND FREE CERTIFICATE CENTRE
+
+This is a critical feature.
+
+Create a dedicated section named:
+
+FREE LEARNING & CERTIFICATION CENTRE
+
+Integrate genuinely free external educational opportunities from:
+
+1. freeCodeCamp.
+2. IBM SkillsBuild.
+3. Infosys Springboard.
+4. Kaggle Learn.
+5. Scaler Topics.
+6. HackerRank.
+7. NPTEL/SWAYAM only where the certificate is genuinely free.
+
+Also investigate additional trustworthy educational providers.
+
+### Strict certificate policy
+
+Only list a course as having a free certificate if the provider genuinely allows the student to obtain the certificate without payment.
+
+Do not include:
+
+- Free course with mandatory paid certificate as a free certificate.
+- Free trials that require payment.
+- Courses with misleading promotional claims.
+- Fake certificates.
+- Unverified training providers.
+- Fabricated course links.
+- Non-existent courses.
+
+Exclude NPTEL courses where a paid examination is required for certification from the free-certificate category. They may be listed in a separate free-learning category without claiming a free certificate.
+
+### Each course listing must contain:
+
+- Course title.
+- Provider.
+- Official course URL.
+- Subject.
+- Difficulty.
+- Estimated duration.
+- Prerequisites.
+- Learning outcomes.
+- Whether the course is free.
+- Whether the certificate is free.
+- Certificate eligibility conditions.
+- Assessment requirements.
+- Last verification date.
+- Availability status.
+
+Provide filters for:
+
+- Programming.
+- DSA.
+- AI/ML.
+- Data Science.
+- Cloud.
+- Cybersecurity.
+- Web Development.
+- Databases.
+- Software Engineering.
+- Career Skills.
+
+### Automatic course verification
+
+Create a scheduled verification process.
+
+- Verify official provider links.
+- Check whether courses remain available.
+- Check certificate eligibility and pricing.
+- Record the verification date.
+- Flag broken or unavailable courses.
+- Require administrative approval for questionable updates.
+- Automatically mark outdated records.
+- Never fabricate verification results.
+
+Do not scrape providers in violation of their terms. Use official APIs, authorised feeds, publicly available metadata or administrator-reviewed records.
+
+---
+
+# PHASE 4 — PROFESSIONAL TEACHING ENGINE
+
+Do not create a random collection of course links.
+
+Build a complete lesson management system.
+
+Every lesson should follow:
+
+1. Learning objective.
+2. Concept explanation.
+3. Why the concept matters.
+4. Visual explanation.
+5. Real-world example.
+6. Step-by-step demonstration.
+7. Programming examples.
+8. Practical exercises.
+9. Knowledge assessment.
+10. Revision notes.
+11. Interview questions.
+12. Related projects.
+
+Provide beginner, intermediate and advanced explanations.
+
+Support:
+- Text lessons.
+- Video lessons.
+- Code examples.
+- Diagrams.
+- Interactive exercises.
+- Quizzes.
+- Downloads where permitted.
+- Bookmarks.
+- Notes.
+- Progress tracking.
+
+Use high-quality external teaching resources only where embedding or linking is authorised.
+
+Do not claim to have created original lectures when only an external link is provided.
+
+---
+
+# PHASE 5 — INTERACTIVE CODING LAB
+
+Build a functioning browser-based programming environment.
+
+Support appropriate execution environments for:
+
+- C.
+- C++.
+- Java.
+- Python.
+- JavaScript.
+- TypeScript.
+- Go.
+- Rust.
+- PHP.
+- Kotlin where supported.
+- SQL.
+
+Features:
+
+- Code editor.
+- Syntax highlighting.
+- Language selector.
+- Run code.
+- Standard input.
+- Standard output.
+- Compiler errors.
+- Runtime errors.
+- Test cases.
+- Custom test cases.
+- Execution time.
+- Memory usage where supported.
+- Submission history.
+- Problem difficulty.
+- Code saving.
+
+Use a secure isolated execution service such as an appropriately configured Judge0 deployment or another sandboxed execution system.
+
+Never execute untrusted student code directly on the main application server.
+
+Apply execution timeouts, memory limits, network restrictions and resource quotas.
+
+Do not display fake successful execution results.
+
+---
+
+# PHASE 6 — PROJECT-BASED LEARNING
+
+Create a complete PROJECT LAB.
+
+Project levels:
+
+BEGINNER:
+- Student Management System.
+- Calculator.
+- Personal Portfolio.
+- Expense Tracker.
+- Library Management System.
+
+INTERMEDIATE:
+- E-commerce Website.
+- Online Examination System.
+- Hospital Management System.
+- Real-time Chat Application.
+- Job Portal.
+- Learning Management System.
+
+ADVANCED:
+- Scalable URL Shortener.
+- Distributed E-commerce Backend.
+- AI Resume Analyzer.
+- RAG-based Knowledge Assistant.
+- Real-time Analytics Platform.
+- Microservices Application.
+- Cloud Deployment Platform.
+- AI-powered Career Assistant.
+
+Each project must contain:
+
+1. Problem statement.
+2. Project objectives.
+3. Real-world use case.
+4. Required skills.
+5. Prerequisites.
+6. Technology stack.
+7. Architecture diagram.
+8. Database design.
+9. Development milestones.
+10. Implementation guidance.
+11. Testing requirements.
+12. Security requirements.
+13. Deployment instructions.
+14. GitHub repository guidance.
+15. Final evaluation rubric.
+
+Students should be required to submit project repositories or supported project files.
+
+Implement actual project evaluation, not a decorative completion button.
+
+Provide originality checks and code-quality feedback where feasible.
+
+---
+
+# PHASE 7 — AI PERSONAL LEARNING ASSISTANT
+
+Implement a genuine AI-powered tutor using a configurable AI provider.
+
+Features:
+
+1. Ask any CSE question.
+2. Explain difficult concepts in simple language.
+3. Provide examples.
+4. Explain code line by line.
+5. Debug errors.
+6. Generate practice questions.
+7. Create quizzes.
+8. Recommend relevant lessons.
+9. Generate personalised roadmaps.
+10. Analyse weak topics.
+11. Recommend revision schedules.
+12. Guide project development.
+13. Simulate technical interviews.
+14. Evaluate submitted answers.
+
+The tutor should understand the student's selected course and lesson context.
+
+Use the student's actual learning progress when generating recommendations, subject to privacy permissions.
+
+Do not fabricate course content, external credentials or placement outcomes.
+
+Protect AI API credentials on the server.
+
+Implement request limits, usage monitoring, error handling and configurable AI providers.
+
+---
+
+# PHASE 8 — ₹16+ LPA PLACEMENT PREPARATION ENGINE
+
+Create a dedicated section named:
+
+CAREER LAUNCH — ₹16+ LPA PREPARATION
+
+This must be a structured preparation programme.
+
+### Required learning tracks
+
+TRACK 1: DSA MASTER
+
+- 300–500 curated problems.
+- Easy, medium and hard.
+- Pattern-based learning.
+- Coding tests.
+- Timed contests.
+- Interview explanations.
+
+TRACK 2: CORE CS INTERVIEWS
+
+- DBMS.
+- OS.
+- CN.
+- OOP.
+- Computer architecture.
+- SQL.
+- Software engineering.
+
+TRACK 3: DEVELOPMENT
+
+Choose a primary stack:
+
+- Java + Spring Boot.
+- MERN.
+- Python + Django/FastAPI.
+- Full-stack TypeScript.
+
+TRACK 4: SYSTEM DESIGN
+
+- LLD.
+- HLD.
+- Design patterns.
+- Scalability.
+- Caching.
+- Database design.
+- Distributed systems.
+
+TRACK 5: APTITUDE
+
+- Quantitative aptitude.
+- Logical reasoning.
+- Verbal ability.
+- Data interpretation.
+
+TRACK 6: AI AND MODERN ENGINEERING
+
+- AI-assisted development.
+- LLM integration.
+- RAG.
+- AI agents.
+- Production AI applications.
+
+### Company preparation
+
+Create separate preparation profiles for:
+
+- Google.
+- Microsoft.
+- Amazon.
+- Adobe.
+- Atlassian.
+- Oracle.
+- Salesforce.
+- Walmart Global Tech.
+- Flipkart.
+- Uber.
+- Other verified technology employers.
+
+For every company, provide:
+
+- Publicly documented selection stages.
+- Role-specific requirements.
+- Eligibility information where published.
+- Coding preparation.
+- Technical question categories.
+- Mock assessments.
+- Interview preparation.
+- Resume expectations.
+
+Clearly label historical interview experiences as historical and unverified reports as community-reported.
+
+Never fabricate previous interview questions or current salary packages.
+
+### Placement readiness score
+
+Create a transparent score based on:
+
+- DSA performance.
+- Core CS knowledge.
+- Coding assessment results.
+- Project quality.
+- Development skills.
+- System design.
+- Communication.
+- Mock interview performance.
+
+Show skill-wise gaps and recommendations.
+
+Do not guarantee a ₹16 LPA job or imply that the readiness score is an actual hiring assessment.
+
+---
+
+# PHASE 9 — STUDENT DASHBOARD
+
+Build a complete personalised dashboard.
+
+Include:
+
+1. Welcome section.
+2. Profile information.
+3. Enrolled courses.
+4. Continue learning.
+5. Learning roadmap.
+6. Weekly study plan.
+7. Daily learning targets.
+8. Course completion.
+9. Coding activity.
+10. DSA progress.
+11. Test results.
+12. Project submissions.
+13. External certificates.
+14. Platform-issued certificates.
+15. Skill graph.
+16. Placement readiness.
+17. Career goals.
+18. Saved courses.
+19. Saved projects.
+20. Notifications.
+21. Learning streak.
+22. Revision reminders.
+23. Recent activity.
+
+All displayed statistics must be calculated from real student activity.
+
+Do not use hardcoded progress values.
+
+---
+
+# PHASE 10 — ADMIN CONSOLE
+
+Build a complete administrative management system.
+
+Admin functions:
+
+### User management
+- Registered users.
+- Student profiles.
+- Email.
+- Registration date.
+- Last login.
+- Account status.
+- Course enrolments.
+- Learning progress.
+- User search.
+- User filters.
+- Account suspension and restoration.
+- Role management.
+
+### Course management
+- Create courses.
+- Edit courses.
+- Delete or archive courses.
+- Create modules.
+- Create lessons.
+- Upload authorised content.
+- Manage resources.
+- Manage difficulty.
+- Publish/unpublish.
+- Assign instructors.
+
+### External certification management
+- Add providers.
+- Add courses.
+- Update URLs.
+- Verify certificate availability.
+- Record verification dates.
+- Approve/reject submissions.
+- Remove invalid listings.
+
+### Project management
+- Add projects.
+- Manage difficulty.
+- Manage requirements.
+- Review submissions.
+- Publish evaluation results.
+
+### Assessment management
+- Create questions.
+- Create coding problems.
+- Manage test cases.
+- Configure time limits.
+- Review results.
+- Manage contests.
+
+### AI management
+- Provider configuration.
+- Model selection.
+- Usage monitoring.
+- Rate limits.
+- Prompt configuration.
+- Error logs.
+
+### Placement management
+- Company profiles.
+- Role listings.
+- Eligibility.
+- Interview resources.
+- Mock tests.
+- Placement preparation content.
+
+### Analytics
+- Total registered students.
+- Active students.
+- Course completion.
+- Popular courses.
+- Student performance.
+- Project completion.
+- Certificate activity.
+- Coding activity.
+- Learning engagement.
+- Platform errors.
+
+All admin operations must be protected by server-side authorization.
+
+Never trust frontend-only admin checks.
+
+Do not expose private student data to ordinary users.
+
+---
+
+# PHASE 11 — AUTHENTICATION AND SECURITY
+
+Implement secure authentication.
+
+Support:
+
+- Email registration.
+- Email/password login.
+- Google sign-in.
+- Forgot password.
+- Password reset.
+- Email verification where configured.
+- Secure sign-out.
+- Session management.
+- Account deletion requests.
+- Protected routes.
+
+Implement:
+
+- Server-side authorization.
+- Role-based access control.
+- Secure database rules.
+- Input validation.
+- Rate limiting.
+- CSRF protection where applicable.
+- XSS protection.
+- Secure headers.
+- API validation.
+- Audit logs.
+- Secret management.
+
+Students must not be able to grant themselves administrator privileges.
+
+Do not hardcode privileged email addresses, API keys, private credentials or service-account secrets into public frontend code.
+
+If administrative accounts are configured, verify their permissions server-side using trusted identity claims or a secure role database.
+
+---
+
+# PHASE 12 — NOTIFICATIONS AND STUDENT ENGAGEMENT
+
+Implement:
+
+- New course notifications.
+- New free certificate alerts.
+- Daily coding challenges.
+- Assignment reminders.
+- Project deadlines.
+- Revision reminders.
+- New learning resources.
+- Placement preparation alerts.
+- Contest announcements.
+- Weekly progress reports.
+
+Support in-app notifications and web push notifications.
+
+Implement Android push notifications if the Android application is configured.
+
+Ask for notification permission appropriately.
+
+Do not claim push notifications are operational until the relevant provider configuration has been tested.
+
+---
+
+# PHASE 13 — ANDROID AND INSTALLABLE EXPERIENCE
+
+Provide a high-quality mobile experience.
+
+If an existing Android project is present, inspect and preserve its working components.
+
+If building a native Android application, use Kotlin and Jetpack Compose.
+
+Requirements:
+
+- Responsive mobile website.
+- Installable PWA.
+- Native Android app integration where applicable.
+- Secure authentication.
+- Google login.
+- Student dashboard.
+- Course browsing.
+- Lesson access.
+- Coding practice.
+- Project tracking.
+- Certificate wallet.
+- Notifications.
+- Saved resources.
+- Offline access to supported downloaded content.
+
+The Android app and website must use the same backend, database and authentication identity.
+
+Do not create duplicate student accounts or a separate disconnected course database.
+
+Maintain consistent learning progress between devices.
+
+---
+
+# PHASE 14 — DATABASE AND BACKEND ARCHITECTURE
+
+Design a scalable and maintainable database.
+
+Include appropriate entities or collections for:
+
+- Users.
+- User profiles.
+- Roles and permissions.
+- Academies.
+- Courses.
+- Modules.
+- Lessons.
+- Resources.
+- Enrolments.
+- Progress.
+- Bookmarks.
+- Notes.
+- Quiz questions.
+- Quiz attempts.
+- Coding problems.
+- Coding submissions.
+- Test cases.
+- Projects.
+- Project submissions.
+- Project evaluations.
+- External certificate providers.
+- External courses.
+- Certificate records.
+- Platform certificates.
+- Company profiles.
+- Career tracks.
+- Placement resources.
+- Mock interviews.
+- Notifications.
+- User activity.
+- AI usage.
+- Admin audit logs.
+
+Use appropriate indexes, relationships, validation and access controls.
+
+Do not create redundant collections or duplicate records unnecessarily.
+
+Use database transactions where appropriate.
+
+Preserve existing production data.
+
+Implement database migrations and backup procedures.
+
+---
+
+# PHASE 15 — PRODUCTION QUALITY AND ERROR PREVENTION
+
+This requirement is mandatory.
+
+Do not stop after creating the UI.
+
+Test the actual product.
+
+### Functional tests
+
+- Registration.
+- Login.
+- Google login.
+- Logout.
+- Password reset.
+- Course enrolment.
+- Lesson completion.
+- Progress tracking.
+- Coding execution.
+- Quiz submission.
+- Project submission.
+- Certificate links.
+- Admin management.
+- Notifications.
+- Mobile navigation.
+
+### Technical tests
+
+- Type checking.
+- Linting.
+- Unit tests.
+- Integration tests.
+- API tests.
+- Database tests.
+- Authentication tests.
+- Authorization tests.
+- Responsive layout tests.
+- Build tests.
+
+### Deployment
+
+- Verify environment variables.
+- Verify production API URLs.
+- Verify database connectivity.
+- Verify authentication domains.
+- Verify CORS configuration.
+- Verify hosting configuration.
+- Verify storage permissions.
+- Verify notification configuration.
+- Verify production build.
+- Verify deployment health.
+
+Never report a successful build without actual build output.
+
+Never mark an integration complete without testing it.
+
+Never hide errors by replacing failed operations with fake success responses.
+
+Provide meaningful loading, empty, success and error states.
+
+---
+
+# PHASE 16 — PROJECT DOCUMENTATION AND DELIVERY
+
+At completion provide:
+
+1. Complete implementation summary.
+2. Architecture overview.
+3. Database schema.
+4. API documentation.
+5. Environment variable template.
+6. Authentication setup instructions.
+7. Admin setup instructions.
+8. Course-management instructions.
+9. Free certificate catalogue management instructions.
+10. Coding execution setup instructions.
+11. AI integration setup instructions.
+12. Notification setup instructions.
+13. Deployment instructions.
+14. Testing results.
+15. Known limitations.
+16. Pending third-party credentials.
+17. Production readiness report.
+
+Keep all internal technical documentation out of the public student interface.
+
+---
+
+# FINAL NON-NEGOTIABLE INSTRUCTIONS
+
+1. Build the real application, not a demonstration.
+2. Inspect the existing project before editing.
+3. Preserve working functionality.
+4. Do not destroy existing authentication or databases.
+5. Do not fabricate courses, certificates, students, statistics or placements.
+6. Only label external certificates free when the complete certificate process is genuinely free.
+7. Use official and trustworthy educational resources.
+8. Build proper teaching materials, not just course-link collections.
+9. Build a working coding environment with secure execution.
+10. Build real assessments and project evaluations.
+11. Use actual student progress.
+12. Make all navigation and buttons functional.
+13. Implement proper backend authorization.
+14. Keep website and Android data synchronised.
+15. Make every page responsive.
+16. Do not expose internal backend information to students.
+17. Do not remove features simply because they are difficult to implement.
+18. If an external integration requires credentials, implement its integration correctly and document the remaining configuration.
+19. Do not claim that a feature works unless it has been tested.
+20. Fix build errors, runtime errors and broken integrations before declaring completion.
+
+## EXECUTION STRATEGY
+
+Work in the following order:
+
+1. Inspect and document the existing project.
+2. Establish the new CSE MASTER architecture and design system.
+3. Implement authentication and core application infrastructure.
+4. Build academies and course management.
+5. Build the free certification centre.
+6. Build teaching and learning functionality.
+7. Build coding laboratory.
+8. Build project laboratory.
+9. Build AI learning assistant.
+10. Build placement preparation engine.
+11. Build student dashboard.
+12. Build admin console.
+13. Implement notifications.
+14. Implement mobile and PWA experience.
+15. Complete testing.
+16. Fix errors.
+17. Validate production deployment.
+18. Deliver documentation and a genuine production-readiness report.
+
+Do not attempt to hide incomplete work behind a polished UI.
+
+If the task is too large for one execution pass, maintain a persistent implementation checklist and continue in phases. Do not discard completed working features when continuing.
+
+The final result must be a complete, professional, scalable and maintainable CSE learning ecosystem.
+
+# PRODUCT VISION
+
+CSE MASTER should become a student's complete destination for:
+
+- Learning computer science.
+- Mastering programming languages.
+- Understanding core CSE subjects.
+- Earning genuinely free external certificates.
+- Building real-world software projects.
+- Practising coding.
+- Learning AI and modern technologies.
+- Preparing for technical interviews.
+- Developing a professional portfolio.
+- Preparing for ₹16 LPA and higher career opportunities.
+
+The product must prioritise genuine education, practical engineering ability, verifiable achievements and measurable student progress.
+
+BUILD CSE MASTER AS A REAL PRODUCTION PRODUCT.
